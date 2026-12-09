@@ -25,7 +25,7 @@ Then read the whole transcript. Note the question or questions asked, where the 
 
 ## Titles and thumbnail text
 
-Write **15 pairs**. A pair is one title and the thumbnail text that goes with it. Mark the three you think are strongest; they come first.
+Write **15 pairs**. A pair is one title and the thumbnail text that goes with it. Put the three you think are strongest first.
 
 The two parts work together and should not say the same thing twice. The title, in English, tells a learner what the video is and why to watch it. The thumbnail text is a few big words on the image that catch the eye first.
 
@@ -71,7 +71,7 @@ Suggest how the video could be split into chapters on YouTube: **3 to 10 chapter
 Make an HTML page. It shows the descriptions at the top, then the chapters, then the pairs as a list the person can tick and copy, with a switch to a view that shows each pair as a mock thumbnail.
 
 1. Open `assets/page-template.html`.
-2. Create a copy as an HTML artifact (or an .html file) and replace only the `DATA` object: `video` (the code and working title if you know them from the file name or the person, such as "EG 691: Munich", otherwise just the topic), the two descriptions, the `chapters`, and the 15 `ideas` with the three top picks first, strongest first, and marked `top: true`. In `thumbnail`, use `\n` where the line should break. Give each idea a `note` of a few words saying what the pair bets on. The note appears as a tooltip in the list and under the thumbnail in the other view. Leave the rest of the template exactly as it is: the thumbnails are grey boxes drawn with CSS, and no images are generated.
+2. Create a copy as an HTML artifact (or an .html file) and replace only the `DATA` object: `video` (the code and working title if you know them from the file name or the person, such as "EG 691: Munich", otherwise just the topic), the two descriptions, the `chapters`, and the 15 `ideas`, strongest first. The page does not mark any idea as a favourite. In `thumbnail`, use `\n` where the line should break. Give each idea a `note` of a few words saying what the pair bets on. The note appears as a tooltip in the list and under the thumbnail in the other view. Leave the rest of the template exactly as it is: the thumbnails are grey boxes drawn with CSS, and no images are generated.
 3. In the chat, add only a short message: the three top picks as plain text, and one line saying the full set, the descriptions and the chapters are on the page.
 
 If you cannot create an HTML page in this conversation, give the same content in the chat instead: the two descriptions together in one code block (English, an empty line, German), the chapter names as a list, then the pairs as a Markdown list in a code block, one per line as `- Title | THUMBNAIL TEXT`.

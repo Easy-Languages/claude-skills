@@ -50,7 +50,6 @@
 
   .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); }
   .idea { padding:10px; }
-  .idea.top { border:2px solid var(--green); }
   .thumb { aspect-ratio:16/9; background:var(--thumb); border-radius:8px; display:flex;
            align-items:center; justify-content:center; padding:10px; text-align:center; overflow:hidden; }
   .thumb span { color:#fff; font:900 clamp(17px, 2.4vw, 25px)/1.08 "Arial Black", Impact, "Helvetica Neue", Arial, sans-serif;
@@ -58,8 +57,6 @@
   .thumb.empty span, td.thumbtext.empty { font-weight:400; font-size:13px; text-transform:none; opacity:.8; }
   .title { font-weight:600; margin:10px 2px 2px; }
   .meta { color:var(--muted); font-size:13px; margin:2px; }
-  .badge { display:inline-block; background:var(--green); color:#fff; font-size:11px; font-weight:700;
-           padding:2px 7px; border-radius:99px; margin-right:6px; vertical-align:2px; white-space:nowrap; }
   [hidden] { display:none !important; }
 </style>
 </head>
@@ -110,10 +107,10 @@ const DATA = {
   // 3 to 10 chapter names, in the order of the video. No timestamps.
   chapters: ["Intro", "Beispielkapitel", "Outro"],
   ideas: [
-    // top: true for the three favourites, which come first.
+    // Strongest ideas first.
     // thumbnail: the text on the thumbnail; "\n" starts a new line; "" for no text.
     // note: a few words on why this pair could work (optional).
-    { top: true, title: "Example Title in English", thumbnail: "BEISPIEL\nTEXT?", note: "The question asked in the video" }
+    { title: "Example Title in English", thumbnail: "BEISPIEL\nTEXT?", note: "The question asked in the video" }
   ]
 };
 // =============================================================================
@@ -164,7 +161,6 @@ DATA.ideas.forEach((idea) => {
   boxes.push(box);
   const tdCheck = el("td", "check"); tdCheck.append(box);
   const tdTitle = el("td");
-  if (idea.top) tdTitle.append(el("span", "badge", "Top pick"));
   tdTitle.append(document.createTextNode(idea.title));
   const tdThumb = el("td", "thumbtext" + (idea.thumbnail ? "" : " empty"), oneLine(idea.thumbnail) || "(no text)");
   tr.append(tdCheck, tdTitle, tdThumb);
@@ -172,11 +168,10 @@ DATA.ideas.forEach((idea) => {
   $("rows").append(tr);
 
   // Thumbnail card
-  const card = el("div", "card idea" + (idea.top ? " top" : ""));
+  const card = el("div", "card idea");
   const thumb = el("div", "thumb" + (idea.thumbnail ? "" : " empty"));
   thumb.append(el("span", null, idea.thumbnail || "(no text on thumbnail)"));
   const title = el("div", "title");
-  if (idea.top) title.append(el("span", "badge", "Top pick"));
   title.append(document.createTextNode(idea.title));
   card.append(thumb, title);
   if (idea.note) card.append(el("div", "meta", idea.note));
