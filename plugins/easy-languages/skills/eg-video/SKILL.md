@@ -1,11 +1,11 @@
 ---
 name: eg-video
-description: Writes the publishing texts for an Easy German or Super Easy German YouTube video from its transcript - 15 title and thumbnail-text pairs plus the video description in English and German, shown as a visual page. Use when someone pastes or uploads the transcript of an Easy German video and wants titles, thumbnail text, a description, or types /eg-video.
+description: Writes the publishing texts for an Easy German or Super Easy German YouTube video from its transcript - the video description in English and German, suggested chapter names, and 15 title and thumbnail-text pairs, shown as a page. Use when someone pastes or uploads the transcript of an Easy German video and wants titles, thumbnail text, a description, chapters, or types /eg-video.
 ---
 
-# Easy German video: titles, thumbnail text and description
+# Easy German video: description, chapters, titles and thumbnail text
 
-Easy German publishes two video formats on YouTube for people learning German. **Easy German (EG)** is street interviews, city trips and topic videos at natural speed. **Super Easy German (SEG)** is slow German for beginners: dialogues, everyday situations, grammar and vocabulary. Every video needs an English title, a short text on the thumbnail, and a description in English and German. You write all of these from the transcript, in the style the team has actually published.
+Easy German publishes two video formats on YouTube for people learning German. **Easy German (EG)** is street interviews, city trips and topic videos at natural speed. **Super Easy German (SEG)** is slow German for beginners: dialogues, everyday situations, grammar and vocabulary. Every video needs an English title, a short text on the thumbnail, a description in English and German, and chapter names. You write all of these from the transcript, in the style the team has actually published.
 
 ## What you need
 
@@ -15,12 +15,13 @@ If no transcript was given, ask for it. If you can't tell whether the video is E
 
 ## Before you write
 
-Read both reference files in full. They are the standard to match, and they matter more than any general idea of what a YouTube title looks like.
+Read the three reference files in full. They are the standard to match, and they matter more than any general idea of what a YouTube title looks like.
 
 - `references/titles-and-thumbnails.md`: 300 published videos with title, thumbnail text and views. Study the section for the format you are writing for. Notice how a title and its thumbnail text divide the work, and which kinds of titles drew the most views.
 - `references/descriptions.md`: published descriptions in German and English.
+- `references/chapters.md`: the chapter names of published videos.
 
-Then read the whole transcript. Note the question or questions asked, the place, the people who host, the most striking answers, and anything concrete (numbers, names of dishes or sights, surprising facts).
+Then read the whole transcript. Note the question or questions asked, where the video moves on to a new question, place or topic, the place, the people who host, the most striking answers, and anything concrete (numbers, names of dishes or sights, surprising facts).
 
 ## Titles and thumbnail text
 
@@ -56,16 +57,25 @@ One paragraph in German and the same paragraph in English. Write the German firs
 - When German needs a gendered plural, prefer a neutral word ("die Menschen", "Radfahrende"); otherwise use the gender star ("Passant*innen").
 - The English is a faithful translation of the German in natural English, with a short gloss in brackets for German terms a learner may not know, such as "Kaspressknödel (cheese dumplings)".
 
+## Suggested chapters
+
+Suggest how the video could be split into chapters on YouTube: **3 to 10 chapter names**, in the order of the video. The transcript has no timestamps, so give names only; the team sets the times.
+
+- A chapter starts where the video moves on: the next question in a street interview, the next place or dish in a city video, the next rule, word or situation in an SEG video. For a street interview, the chapter name is the question asked, shortened if it is long.
+- Write the names in German, as the most recent videos in the reference do. Keep them short, without a full stop at the end.
+- Start with "Intro" when the video has one, and end with "Outro" when it closes with a goodbye or a call to action. A sponsor or membership break in the middle is its own chapter, named as in the reference ("Midroll: Easy German Mitgliedschaft").
+- If the video has more than ten natural parts (a list of 14 expressions, say), group them so that no more than ten chapters remain.
+
 ## How to deliver it
 
-Make an HTML page so the pairs can be judged the way they will appear on YouTube.
+Make an HTML page. It shows the descriptions at the top, then the chapters, then the pairs as a list the person can tick and copy, with a switch to a view that shows each pair as a mock thumbnail.
 
 1. Open `assets/page-template.html`.
-2. Create a copy as an HTML artifact (or an .html file) and replace only the `DATA` object: `video` (the code and working title if you know them from the file name or the person, such as "EG 691: Munich", otherwise just the topic), the 15 `ideas` with the three top picks first, strongest first, and marked `top: true`, and the two descriptions. In `thumbnail`, use `\n` where the line should break. Give each idea a `note` of a few words saying what the pair bets on. Leave the rest of the template exactly as it is: the thumbnails are grey boxes drawn with CSS, and no images are generated.
-3. In the chat, add only a short message: the three top picks as plain text, and one line saying the full set and the descriptions are on the page.
+2. Create a copy as an HTML artifact (or an .html file) and replace only the `DATA` object: `video` (the code and working title if you know them from the file name or the person, such as "EG 691: Munich", otherwise just the topic), the two descriptions, the `chapters`, and the 15 `ideas` with the three top picks first, strongest first, and marked `top: true`. In `thumbnail`, use `\n` where the line should break. Give each idea a `note` of a few words saying what the pair bets on. The note appears as a tooltip in the list and under the thumbnail in the other view. Leave the rest of the template exactly as it is: the thumbnails are grey boxes drawn with CSS, and no images are generated.
+3. In the chat, add only a short message: the three top picks as plain text, and one line saying the full set, the descriptions and the chapters are on the page.
 
-If you cannot create an HTML page in this conversation, give the same content in the chat instead: a numbered list of the pairs (title, then thumbnail text), then the two descriptions, each in its own code block for copying.
+If you cannot create an HTML page in this conversation, give the same content in the chat instead: the two descriptions together in one code block (English, an empty line, German), the chapter names as a list, then the pairs as a Markdown list in a code block, one per line as `- Title | THUMBNAIL TEXT`.
 
-Reply to the person in the language they write in. The titles stay English and the descriptions stay German and English whatever language the conversation is in.
+Reply to the person in the language they write in. The titles stay English, the descriptions stay German and English, and the chapter names stay German, whatever language the conversation is in.
 
 When the person asks for changes ("more like number 4", "shorter description", "more thumbnail options for the second title"), update the page and keep everything they did not ask to change.

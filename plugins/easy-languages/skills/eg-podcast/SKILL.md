@@ -30,7 +30,7 @@ Then read the whole transcript. Note the segments and their topics, who is speak
 
 ## Titles
 
-Write **40 title ideas** in two groups of about 20, and above them name your **three favourites** with half a sentence each on why.
+Write **40 title ideas** in two groups of about 20.
 
 **Group 1: quotes.** Words actually said in the episode: a funny, strange or memorable phrase, an idiom that is discussed, a claim someone makes. Most published titles are of this kind ("Berlin ist nicht Deutschland", "Außen hui, innen pfui", "Empathie für Tauben"). Keep the speaker's words: you may cut a sentence down to its core, drop filler words and write numbers as digits, but do not reword it into something nobody said. If the episode has an "Ausdruck der Woche", it is always a candidate.
 
@@ -65,12 +65,10 @@ It lists topics; it does not tell them. Interview and special episodes instead g
 
 Answer in the chat, in this order:
 
-1. **Favoriten**: your three favourites, picked from the 40 and shown with their number from the lists below, each with its short reason.
-2. **Titel: Zitate**: a numbered list.
-3. **Titel: Themen**: a numbered list, continuing the numbering so every title can be referred to by its number.
-4. **Beschreibung**: in a code block, so it can be copied in one click, followed by its character count.
-5. **Kurzbeschreibung**: in a code block, followed by its character count.
+1. **Titel**: all 40 titles in one code block, as a Markdown list (`- Title`), so the whole list can be copied in one click and pasted elsewhere. Quotes first, then an empty line, then the topics. Nothing but the titles: no numbers, no headings inside the block, no favourites, no comments or reasons.
+2. **Beschreibung**: in a code block, followed by its character count.
+3. **Kurzbeschreibung**: in a code block, followed by its character count.
 
 Count the characters, spaces included, before you state a number ("489 Zeichen"), and rewrite if a text falls outside its range.
 
-Reply to the person in the language they write in, and in German if they sent only the transcript; the titles and both descriptions are always German. When they ask for changes ("more like 7 and 23", "shorter", "less about politics"), give only what they asked for and leave the rest as it was.
+Reply to the person in the language they write in, and in German if they sent only the transcript; the titles and both descriptions are always German. When they ask for changes ("more like „Empathie für Tauben“", "shorter", "less about politics"), give only what they asked for and leave the rest as it was.
