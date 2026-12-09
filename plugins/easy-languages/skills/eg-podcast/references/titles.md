@@ -1,0 +1,304 @@
+# Published episode titles
+
+The titles of the last 300 Easy German Podcast episodes, newest first, collected on 2026-12-09. Each line is the episode number and the title as published.
+
+- 716: Ich-Handbuch
+- 715: Berlin ist nicht Deutschland
+- 714: Die Jagd nach dem perfekten Tag
+- 713: Außen hui, innen pfui
+- 712: Die meisten Unfälle passieren im Haushalt
+- 711: In Fahrt kommen
+- 710: Warum lebt Manuel so ordentlich?
+- 709: Unfreundlichkeitstrainings bei Aldi
+- 708: So hilft eine Hebamme
+- 707: Mit dem System befreundet
+- 706: Frauenpower
+- 705: Ein Podcast zum Deutschlernen (live aus Berlin)
+- 704: Multispaß
+- 703: In der Küche wird Politik gemacht
+- 702: Dialekt oder Akzent?
+- 701: Aktivismus in Deutschland — Jakob Springfeld über Heimat, Demokratie und Engagement
+- 700: Die Kunst des Loslassens
+- 699: Pipi-Kacka-Humor
+- 698: Wie Lara ganz alleine akzentfrei Deutsch gelernt hat
+- 697: Alles cringe
+- 696: Das fünfte Rad am Wagen
+- 695: Die Angst vor der Angst
+- 694: Was passiert, wenn die AfD regiert?
+- 693: Eine Fahrradtour mit Barack Obama
+- 692: Gottlos
+- 691: Auf Fehler scheißen
+- 690: Vom Einwanderer zum Staatsbürger in 3 Jahren
+- 689: Corinna Schmud
+- 688: Anarchie im Kühlschrank
+- 687: Kontakt mit dem Lack eines Autos
+- 686: Den Schuh zieh ich mir nicht an!
+- 685: Ich geh Crashout
+- 684: Als Praktikantin im Deutschen Bundestag
+- 683: Wenn dein Kind deine Deutschlehrerin ist
+- 682: Ein Freund, den du noch nicht kennst
+- 681: Alle Schraubenzieher sollten Kreuzschlitzschraubenzieher sein
+- 680: Schreckliche vs. schöne deutsche Wörter (live aus Köln)
+- 679: Der Bundeskanzler vertraut uns nicht
+- 678: Ich wusste nicht mal, was eine rote Karte ist
+- 677: Auf jeden Topf passt ein Deckel
+- 676: Präzise an der Stimmung im Land vorbei
+- 675: Die WM hat meinen Schlaf ruiniert
+- 674: Doobie Scoot Canoe
+- 673: Wie schwer ist österreichisches Deutsch wirklich?
+- 672: Die großen Fragen des Lebens
+- 671: Hat Deutschland aus der Geschichte gelernt?
+- 670: Wie Deutsche mit ihren Nachbarn kommunizieren
+- 669: Was ist eine Kartoffel?
+- 668: Caris Chance, berühmt zu werden
+- 667: Die Zeit unseres Lebens
+- 666: Raus aus dem Hamsterrad
+- 665: Komfortzone im Aldi
+- 664: Scheiß auf MBA, mach doch YOLO
+- 663: Sind Deutsche kalt?
+- 662: Gesundheitsfreaks
+- 661: Empathie für Tauben
+- 660: Vögel, die ich ablehne
+- 659: Der Aldi-Äquator
+- 658: Mit deinen Bakterien schon am Nacho
+- 657: Karotten und KI
+- 656: Geplante Obsoleszenz
+- 655: Janusz' erste Gitarre
+- 654: So sind die Deutschen
+- 653: Selfies beim Gynäkologen
+- 652: Gesundheitswochen bei Easy German
+- 651: Gammeltag
+- 650: 😂💀😭💅🙂🐸😍🍑
+- 649: Wie schwer ist der deutsche Einbürgerungstest? (Teil 2) - Ein Bär, der ein Taxi ruft
+- 648: Wie schwer ist der deutsche Einbürgerungstest? (Teil 1) – Ein Adler, der die Bizepse flext
+- 647: Weltmeister im Sparen (mit Saidi Sulilatu von Finanztip)
+- 646: Das ist mir Wurst
+- 645: Ein Job bei Easy German: Top oder Flop?
+- 644: Die Deutschen sind einfach überall
+- 643: Eine Frage des Erwartungsmanagements
+- 642: 6 Fehler, die auch fortgeschrittene Deutschlerner machen
+- 641: Die 50-Dollar-Odyssee
+- 640: Mit dem Gewürzschlüsselanhänger um die Welt
+- 639: Von der JOMO in die FOMO
+- 638: Clickbait im Tagebuch
+- 637: Credits to the Germans
+- 636: 700 Bücher in 5 Jahren
+- 635: Rot und Blau trägt die Sau
+- 634: Döner mit alles
+- 633: Ein bisschen doof und kleine Arme
+- 632: 5 Tipps für eine bessere Aussprache im Deutschen (mit Kris Bach)
+- 631: Stimmen aus dem Iran
+- 630: Haus verlassen — ja oder nein?
+- 629: Bitte wenden Sie sich an das Kontaktformular
+- 628: Die kleinen und großen Unperfektheiten von Cari und Janusz
+- 627: Der Easy German Jahresrückblick 2025 (Teil 2) - Kleines Feedback von Janusz
+- 626: Der Easy German Jahresrückblick 2025 (Teil 1) - Eine runde Sache
+- 625: Die Angst vor Fehlern umarmen
+- 624: Zivile Seenotrettung (mit Dorothee Krämer von Sea-Watch)
+- 623: Hat jemand Ananas?
+- 622: Geben macht glücklicher als Nehmen
+- 621: Drei Tonnen Stahl unterm Arsch
+- 620: Urin hilft nicht gegen Quallenstiche
+- 619: Firmengeheimnisse
+- 618: Therapie in Deutschland — Wo findet man Hilfe?
+- 617: Ist das noch unser Amerika? (mit Volker Depkat)
+- 616: Der längste Zug Europas
+- 615: Eine echte Kartoffel
+- 614: 2 + 2 = 4
+- 613: Kommt nicht in die Tüte
+- 612: Gebongt
+- 611: Vielversprechend
+- 610: Mentale Gesundheit in Deutschland — Fragen und Antworten mit einer deutschen Psychiaterin
+- 609: Das crazy!
+- 608: In den Krallen des Meta-Konzerns
+- 607: Die Wasserkocher-Odyssee
+- 606: Nice ist das neue Cool
+- 605: Beste vs. schlechteste Städte in Deutschland
+- 604: Tja
+- 603: Das Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz
+- 602: Bock auf das Abenteuer
+- 601: Das neue Easy German
+- 600: Hier klicken
+- 599: Sonne, Mond und Erde
+- 598: Ein Meter Autobahn für 225.000 Euro
+- 597: Supersexy Käsebrot
+- 596: Macht jeder Deutsche so oft Urlaub?
+- 595: 7 Fehler, die Janusz nach 40 Jahren Deutsch lernen immer noch macht
+- 594: Ist Deutsch sprechen out?
+- 593: Karton mit G
+- 592: Kampf der Generationen
+- 591: Liegestütze für Instagram
+- 590: Sieben Kontakte zum Papst
+- 589: Wie funktioniert Creme?
+- 588: Wofür benutzen die Deutschen ChatGPT?
+- 587: Der Muscle Beach von Berlin
+- 586: Annas Weg zur Notfallsanitäterin
+- 585: Ab wann ist man Europäer?
+- 584: Janusz geht aufs Ganze
+- 583: Der Personal Assistant von George Clooney
+- 582: Haben oder sein?
+- 581: Warum starren die Schweizer? (Live aus Basel)
+- 580: Niveau ist keine Hautcreme
+- 579: Digital-Detox-Hütten
+- 578: Gemütlichkeit ist ein Lebenskonzept
+- 577: Verdammt, was ist das alles?!
+- 576: So ein Fiebertraum
+- 575: Weltschmerz
+- 574: Zweimal gurgeln für Friedrich Merz
+- 573: Mit dem Fahrrad von Deutschland nach Südafrika
+- 572: Kennst du Pfeffer?
+- 571: Unterwegs in der Nerd-Sphäre
+- 570: Jeden Tag 8 Stunden auf dem Fahrrad
+- 569: Mit ChatGPT verheiratet
+- 568: Das Fahrrad schlägt alles
+- 567: Dreimal am Tag ins Restaurant
+- 566: Die beste Zeit ist jetzt
+- 565: Lebenslauf mit Times New Roman
+- 564: Paypalen auf dem Flohmarkt
+- 563: Factory Reset in Namibia
+- 562: Die meisten Menschen sind Tauben
+- 561: Aufgeschoben ist nicht aufgehoben
+- 560: Geburtstag im Krankenhaus
+- 559: Darf man ein Geschenk zurückfordern?
+- 558: Ein Land mit Suchtfaktor
+- 557: Zahnseide verlängert das Leben
+- 556: Eine Gedächtnismethode für deutsche Artikel
+- 555: Bei mir ist immer Zuckerfest
+- 554: Die Kassetten müssen zerstört werden
+- 553: Vergangenheitsbewältigungsweltmeister
+- 552: So glücklich wie noch nie
+- 551: Die Stadt mit der roten Brücke
+- 550: Komm, wir fahren 130!
+- 549: 137 Tage verhandelt
+- 548: Wie zeigen die Deutschen ihre Liebe?
+- 547: Glücksgefühle beim Einparken
+- 546: Die Brandmauer
+- 545: Wenn der Techniker die Klingel nicht findet
+- 544: Schokolade einatmen
+- 543: Mehr Drama bei Easy German
+- 542: Kannst du mir 20 Cent paypalen?
+- 541: Ich wringe den Wischmopp aus, spüle ihn im Geschirrspüler und lege ihn ins Gefrierfach.
+- 540: Das Jahr 2025 existiert
+- 539: Irgendwie komisch
+- 538: Der Easy German Jahresrückblick 2024 (Teil 2) - Der einzige echte Benjamin Button
+- 537: Der Easy German Jahresrückblick 2024 (Teil 1) - Zwischen den Jahren
+- 536: Der Grinch
+- 535: Von und mit Carina Schmid
+- 534: Glückspilz
+- 533: Immer wenn ich Sprachnachrichten schicke
+- 532: Das Popelmikrofon
+- 531: Freunde, die wir noch nie getroffen haben
+- 530: Das Land des ewigen Winters
+- 529: Warum gehen Ameisen nicht in die Kirche?
+- 528: Das Nackenhörnchen
+- 527: Die deutsche Taylor Swift
+- 526: Alles toll im Bikini-Atoll
+- 525: Olaf Scholz haut auf den Tisch
+- 524: Wenn der Berglöwe angreift: Zurückkämpfen!
+- 523: Was US-Amerikaner*innen über Deutschland denken
+- 522: In der Holzklasse
+- 521: 16 Pferde in verschiedenen Positionen
+- 520: Das kostet ein Vermögen!
+- 519: Gags im Testament
+- 518: Cringe deutsche Reime
+- 517: Lass es dir schmecken!
+- 516: Allein, aber nicht einsam
+- 515: Kulturschock Deutschland
+- 514: Ein paar Hopser auf dem Mond
+- 513: Tech-Nerd Cari Safari
+- 512: Gierig nach Neuem
+- 511: Die Staubsauger-Welt ist permanent im Umbruch
+- 510: GuMo aus der FeWo
+- 509: ...weil es umsonst war
+- 508: Kekse, Kroatien und Songs für Liam
+- 507: Ein ganzes Zimmer voller Sperrmüll
+- 506: Philosophieren lernen heißt sterben lernen
+- 505: Musik zum Deutschlernen
+- 504: Abschalten
+- 503: Sonnencreme mit Sand
+- 502: Immanuel Fabelhaft
+- 501: Boykott und Eifersucht
+- 500: Cari weint
+- 499: Geliked, geliket, gelikt?
+- 498: Polen vs. Pollen
+- 497: Die Vollkorn-Norm
+- 496: Unsere Unsicherheiten
+- 495: Deutschland trägt Pink
+- 494: Die Wahrheit über das knackige 7:1
+- 493: Da ist der Wurm drin
+- 492: EM-Fieber
+- 491: Wir werden das Kind schon schaukeln
+- 490: Ist das noch Gemüse (oder ist das schon ein Gott)?
+- 489: Top oder Flop: Österreichische Snacks
+- 488: Ein ikonisches Lachen
+- 487: Feiertage, die keiner versteht
+- 486: Ein Hobby für vier Wochen
+- 485: Die unsterbliche Bratwurst
+- 484: Vater und Sohn
+- 483: Waffen, Fische, Wölfe
+- 482: Alle Menschen mögen Hummus, nur Janusz Hamerski nicht
+- 481: Warum ist die deutsche Bürokratie so ineffizient? (mit Ulf Buermeyer)
+- 480: Wegen mir
+- 479: Berliner Schnauze
+- 478: Rambazamba
+- 477: Sei kein Arschloch!
+- 476: Klagen auf hohem Niveau
+- 475: 350 Fragen über Deutschland - Einbürgerung in Deutschland (Teil 2)
+- 474: 193 Länder ohne Visum - Einbürgerung in Deutschland (Teil 1)
+- 473: Berlin ist hässlich und stolz darauf
+- 472: Was kann Deutschland von Polen lernen? Ein Gespräch mit dem deutschen Botschafter in Warschau
+- 471: Manuel untergetaucht
+- 470: Gendern verboten
+- 469: Warschau - Einfach anders
+- 468: Der Kick namens Mittagsschlaf
+- 467: Ein großes Geschäft
+- 466: Orange ist das bessere Gelb
+- 465: Whisky in der Zahnarztpraxis
+- 464: Ganz Deutschland ist paranoid
+- 463: Manipulierte Tagesthemen
+- 462: Ein Atomkraftwerk sparen (gefährliches Halbwissen)
+- 461: Beschwerde beim Papst
+- 460: Fliegende Fahrräder
+- 459: Das ist halt so
+- 458: Na?
+- 457: Schreiben wie ein Drittklässler
+- 456: Wie Teresa den Krebs besiegt hat
+- 455: Schwer zu ertragen
+- 454: Ein Wasserfall an Bord
+- 453: Angst um die Milliarden
+- 452: Deutschland demonstriert
+- 451: Kulturschock Schweiz
+- 450: Hokuspokus beim HNO-Arzt
+- 449: Eine bunte Identität
+- 448: Schreibtischli
+- 447: Bürokratie wegmachen!
+- 446: Jedes Bücken ist gut für'n Rücken
+- 445: Der Easy German Jahresrückblick 2023
+- 444: Das Wort des Jahres
+- 443: Man muss Geduld haben - Wohnen in Deutschland (Teil 2)
+- 442: 44 Quadratmeter pro Nase - Wohnen in Deutschland (Teil 1)
+- 441: Manuel und Tofu fahren Schlitten
+- 440: Angeschlagen
+- 439: Auf der Suche nach Berlin
+- 438: Es geht sich aus
+- 437: Tapetenwechsel
+- 436: Alle waren dicht, Goethe war Dichter
+- 435: Deutsch ist flexibler, als man denkt
+- 434: William se Conkara
+- 433: Grandios gescheitert
+- 432: Schwamm drüber
+- 431: Dinosaurier-Kostüm im Bundestag
+- 430: Bananentick
+- 429: Rassismus in Deutschland
+- 428: Ist das ein Trend, goofy zu sein?
+- 427: Brauchst du vielleicht einen Tisch?
+- 426: Die Realität ist komplex
+- 425: Die Welt ist keine Checkliste
+- 424: Zwei Pässe, drei Identitäten
+- 423: 10 Tage nicht erreichbar
+- 422: Der Tag der Deutschen Einheit
+- 421: We inform you!
+- 420: Unter 4 Sterne geh ich nicht hin
+- 419: Jeder ist ein Philosoph
+- 418: Ein Boomer, wie er im Buche steht
+- 417: Geheimwort "Blume"

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Title and thumbnail ideas</title>
+<style>
+  :root { --bg:#f6f6f4; --card:#fff; --ink:#1c1c1a; --muted:#6b6b66; --line:#e2e2dd; --green:#2f8a2a; --thumb:#8d8d8a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161615; --card:#222220; --ink:#f0f0ec; --muted:#a3a39c; --line:#3a3a36; --green:#62c25c; --thumb:#5c5c59; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px 16px 48px; background:var(--bg); color:var(--ink);
+         font:16px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:1080px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:36px 0 12px; }
+  .sub { color:var(--muted); margin:0 0 8px; }
+  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); }
+  .idea { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px; }
+  .idea.top { border:2px solid var(--green); }
+  .thumb { aspect-ratio:16/9; background:var(--thumb); border-radius:8px; display:flex;
+           align-items:center; justify-content:center; padding:10px; text-align:center; overflow:hidden; }
+  .thumb span { color:#fff; font:900 clamp(17px, 2.4vw, 25px)/1.08 "Arial Black", Impact, "Helvetica Neue", Arial, sans-serif;
+                text-transform:uppercase; letter-spacing:.3px; text-shadow:0 2px 5px rgba(0,0,0,.6); white-space:pre-line; }
+  .thumb.empty span { font-weight:400; font-size:13px; text-transform:none; opacity:.8; }
+  .title { font-weight:600; margin:10px 2px 2px; }
+  .meta { color:var(--muted); font-size:13px; margin:2px; }
+  .badge { display:inline-block; background:var(--green); color:#fff; font-size:11px; font-weight:700;
+           padding:2px 7px; border-radius:99px; margin-right:6px; vertical-align:2px; }
+  .text { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:14px; }
+  .text h3 { margin:0 0 6px; font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); }
+  .text p { margin:0; }
+  button { font:inherit; font-size:13px; margin-top:10px; padding:5px 12px; border-radius:8px;
+           border:1px solid var(--line); background:transparent; color:var(--ink); cursor:pointer; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="heading"></h1>
+  <p class="sub">Grey boxes stand in for the thumbnail image; the white text is the suggested thumbnail text.</p>
+
+  <h2>Title and thumbnail pairs</h2>
+  <div class="grid" id="ideas"></div>
+
+  <h2>Description</h2>
+  <div id="texts"></div>
+</main>
+
+<script>
+// ====== Fill in DATA only. Leave everything else in this file as it is. ======
+const DATA = {
+  video: "EG 000: working title or topic",
+  ideas: [
+    // top: true for the three favourites, which come first.
+    // thumbnail: the text on the thumbnail; "\n" starts a new line; "" for no text.
+    // note: a few words on why this pair could work (optional).
+    { top: true, title: "Example Title in English", thumbnail: "BEISPIEL\nTEXT?", note: "The question asked in the video" }
+  ],
+  descriptionEN: "Learn German with our street interviews: In this episode, …",
+  descriptionDE: "Lernt Deutsch mit unseren Straßeninterviews: In dieser Episode …"
+};
+// =============================================================================
+
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+document.getElementById("heading").textContent = DATA.video;
+document.title = DATA.video;
+
+const ideas = document.getElementById("ideas");
+DATA.ideas.forEach((idea, i) => {
+  const card = el("div", "idea" + (idea.top ? " top" : ""));
+  const thumb = el("div", "thumb" + (idea.thumbnail ? "" : " empty"));
+  thumb.append(el("span", null, idea.thumbnail || "(no text on thumbnail)"));
+  const title = el("div", "title");
+  if (idea.top) title.append(el("span", "badge", "Top pick"));
+  title.append(document.createTextNode(idea.title));
+  card.append(thumb, title);
+  if (idea.note) card.append(el("div", "meta", idea.note));
+  ideas.append(card);
+});
+
+const texts = document.getElementById("texts");
+[["English", DATA.descriptionEN], ["Deutsch", DATA.descriptionDE]].forEach(([label, text]) => {
+  const box = el("div", "text");
+  const p = el("p", null, text);
+  const btn = el("button", null, "Copy");
+  btn.onclick = () => {
+    const done = () => { btn.textContent = "Copied"; setTimeout(() => (btn.textContent = "Copy"), 1500); };
+    const select = () => { const r = document.createRange(); r.selectNodeContents(p); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    try { navigator.clipboard.writeText(text).then(done, select); } catch { select(); }
+  };
+  box.append(el("h3", null, label), p, btn);
+  texts.append(box);
+});
+</script>
+</body>
+</html>

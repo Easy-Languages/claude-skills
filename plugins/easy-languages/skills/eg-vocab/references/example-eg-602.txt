@@ -1,0 +1,43 @@
+Adj, ausgelernt, fully trained
+Adj, ausgeschlafen, well-rested
+Verb, ausleben, to live out
+Noun[f], Bedeutung[Bedeutungen], meaning
+Adj, beruflich, professional
+Noun[f], Beziehung[Beziehungen], relationship
+Adv, bislang, so far
+Verb, brennen, to burn
+Noun[f], Bühne[Bühnen], stage
+Adv, dadurch, thereby
+Noun[f], Ebene[Ebenen], level
+Noun[f], Empfehlung[Empfehlungen], recommendation
+Verb, sich ergeben, to arise
+Noun[f], Findungsphase[Findungsphasen], orientation phase
+Noun[f], Führungsebene[Führungsebenen], management level
+Adj, gebürtig, native
+Verb, genießen, to enjoy
+Adj, gesellschaftlich, social
+Noun[m], Großkonzern[Großkonzerne], corporation
+Verb, herschaffen, to bring here
+Noun[m], Horizont[Horizonte], horizon
+Phr, im Voraus, in advance
+Adv, inwieweit, to what extent
+Phr, jemandem die Daumen drücken, to keep one's fingers crossed
+Noun[m], Jurist[Juristen], lawyer
+Noun[m], Klimaschutz[], climate protection
+Noun[m], Lebensunterhalt[], livelihood
+Noun[f], Maxime[Maximen], maxim
+Noun[m], Meister[Meister], master
+Adv, neulich, recently
+Adv, normalerweise, usually
+Noun[m], Ruhestand[], retirement
+Noun[f], Sicherheit[Sicherheiten], security
+Noun[f], Spontanität[], spontaneity
+Noun[n], Sprichwort[Sprichwörter], proverb
+Noun[m], Spruch[Sprüche], saying
+Noun[m], Umbruch[Umbrüche], upheaval
+Verb, verschwenden, to waste
+Verb, vorantreiben, to advance
+Noun[f], Vorlesung[Vorlesungen], lecture
+Noun[m], Vorzug[Vorzüge], advantage
+Adv, weiterhin, still
+Phr, Zeit verbringen, to spend time

@@ -1,0 +1,92 @@
+Noun[f], Abteilung[Abteilungen], department
+Cnj, als, as, when
+Noun[f], Altersgruppe[Altersgruppen], age group
+Adv, am liebsten, preferably
+Verb, anmelden, to register
+Verb, ausleihen, to borrow
+Verb, ausstellen, to issue, exhibit
+Noun[m], Ausweis[Ausweise], ID card
+Noun[m], Autor[Autoren], author
+Noun[f], Autorin[Autorinnen], female author
+Verb, sich beeilen, to hurry
+Noun[f], Begeisterung[], enthusiasm
+Verb, bekommen, to get, receive
+Noun[f], Benutzungsgebühr[Benutzungsgebühren], usage fee
+Noun[m], Bereich[Bereiche], area, field
+Noun[f], Bibliothek[Bibliotheken], library
+Noun[m], Bibliothekar[Bibliothekare], librarian
+Noun[m], Bibliotheksausweis[Bibliotheksausweise], library card
+Verb, blättern, to leaf through
+Verb, brauchen, to need
+Noun[n], Buch[Bücher], book
+Noun[n], Buchcover[Buchcover], book cover
+Noun[f], Bücherei[Büchereien], library
+Adv, einfach, simply
+Verb, einscannen, to scan
+Phr, Entschuldigung, excuse me, sorry
+Verb, erkunden, to explore
+Adv, erst, only, not until
+Adv, etwa, approximately
+Adv, fast, almost
+Verb, fesseln, to captivate
+Verb, sich freuen, to be happy
+Noun[f], Gebühr[Gebühren], fee
+Noun[n], Gedicht[Gedichte], poem
+Adv, gemeinsam, together
+Noun[n], Genre[Genres], genre
+Noun[f], Geschichte[Geschichten], story, history
+Phr, Glück haben, to be lucky
+Adj, gültig, valid
+Verb, heißen, to be called
+Noun[f], Herausforderung[Herausforderungen], challenge
+Adj, illustriert, illustrated
+Noun[n], Inhaltsverzeichnis[Inhaltsverzeichnisse], table of contents
+Noun[n], Jugendbuch[Jugendbücher], youth book
+Noun[m], Jugendlicher[Jugendliche], young person, teenager
+Noun[m], Kalender[Kalender], calendar
+Noun[n], Kapitel[Kapitel], chapter
+Adj, kostenlos, free
+Noun[m], Krimi[Krimis], crime novel
+Adj, langsam, slow
+Verb, lassen, to let, leave
+Verb, lesen, to read
+Noun[f], Liebesgeschichte[Liebesgeschichten], love story
+Verb, liegen lassen, to leave behind
+Phr, Lust haben, to feel like doing something
+Noun[n], Märchen[Märchen], fairy tale
+Adv, mindestens, at least
+Verb, mitmachen, to participate
+Verb, mitnehmen, to take along
+Adj, nützlich, useful
+Adj, öffentlich, public
+Noun[m], Ort[Orte], place
+Noun[f], Parallelwelt[Parallelwelten], parallel world
+Noun[n], Passwort[Passwörter], password
+Noun[m], Personalausweis[Personalausweise], personal ID
+Noun[f], Philosophie[], philosophy
+Verb, prägen, to shape
+Noun[n], Regal[Regale], shelf
+Adj, riesig, huge
+Noun[m], Roman[Romane], novel
+Adj, ruhig, calm, quiet
+Noun[n], Sachbuch[Sachbücher], non-fiction book
+Noun[f], Schriftstellerin[Schriftstellerinnen], female writer
+Verb, sprechen, to speak
+Verb, stöbern, to browse
+Noun[n], Thema[Themen], topic
+Noun[m], Titel[Titel], title
+Adv, überall, everywhere
+Verb, vergessen, to forget
+Verb, verlieren, to lose
+Verb, verraten, to reveal
+Verb, versinken, to sink, to become absorbed
+Adj, vorhanden, available
+Noun[f], Welt[Welten], world
+Adj, wichtig, important
+Adv, wieder, again
+Adj, wissenschaftlich, scientific
+Verb, zeigen, to show
+Noun[f], Zeit[], time
+Noun[n], Ziel[Ziele], goal
+Phr, zu Hause, at home
+Noun[m], Zug[Züge], train
