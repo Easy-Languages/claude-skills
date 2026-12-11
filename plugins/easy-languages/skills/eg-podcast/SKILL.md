@@ -1,6 +1,6 @@
 ---
 name: eg-podcast
-description: Writes the publishing texts for an Easy German Podcast episode from its transcript - 40 title ideas, the episode description and the short description, all in German. Use when someone pastes or uploads the transcript of an Easy German Podcast episode and wants title ideas, a description, a short description (subtitle), or types /eg-podcast.
+description: Writes the publishing texts for an Easy German Podcast episode from its transcript - 40 title ideas, three different versions of the episode description, and the short description, all in German. Use when someone pastes or uploads the transcript of an Easy German Podcast episode and wants title ideas, a description, a short description (subtitle), or types /eg-podcast.
 ---
 
 # Easy German Podcast: titles, description and short description
@@ -44,10 +44,22 @@ For both groups:
 
 ## Description
 
-One paragraph of **400 to 500 characters** for the top of the show notes.
+Write **three versions** of the description, each one paragraph of **400 to 500 characters** for the top of the show notes. The team picks one, so the three must be three different ways of summing up the episode, not three wordings of the same summary.
+
+Give each version its own approach. These are the usual ones; choose the three that suit the episode, and use another approach when the episode calls for it:
+
+- **In order**: walks through the main topics in the order of the episode, joined naturally ("Dann …", "Anschließend …", "Außerdem …", "Zum Schluss …"). This is the shape of most published descriptions, so one of the three is always this one.
+- **One topic in front**: opens with the strongest or most unusual topic and gives it most of the room, then names the rest briefly.
+- **Another topic in front**: the same, built around a different topic, so the two put a different part of the episode in the foreground.
+- **As a whole**: describes what the episode is about overall, the thread or mood that connects its parts, and names the topics inside that picture instead of listing them one after the other.
+- **From a question**: opens with a question or a tension the episode deals with ("Warum …?", "Was passiert, wenn …?") and tells the episode from there.
+
+The three versions differ in what comes first, what gets the most room and how the paragraph is built. They do not differ in the facts, and none of them leaves out a main topic entirely.
+
+All three follow the same rules:
 
 - In the "wir" voice, naming the hosts by first name where it helps ("Cari ist zurück aus Marokko und gibt Tipps zum Fliegen. Dann sprechen wir über …").
-- Walk through the main topics in the order of the episode, joined naturally ("Dann …", "Anschließend …", "Außerdem …", "Zum Schluss …"). Name the segment when the reference does ("In „Das nervt“ ärgert Manuel sich darüber, dass …").
+- Name the segment when the reference does ("In „Das nervt“ ärgert Manuel sich darüber, dass …").
 - Concrete and plain: say what is discussed, in simple German a learner can follow.
 - No greeting, no call to listen, subscribe or join, no sponsor, and no closing line that sums up or praises the episode.
 - German quotation marks („…“) for expressions and segment names.
@@ -66,9 +78,9 @@ It lists topics; it does not tell them. Interview and special episodes instead g
 Answer in the chat, in this order:
 
 1. **Titel**: all 40 titles in one code block, as a Markdown list (`- Title`), so the whole list can be copied in one click and pasted elsewhere. Quotes first, then an empty line, then the topics. Nothing but the titles: no numbers, no headings inside the block, no favourites, no comments or reasons.
-2. **Beschreibung**: in a code block, followed by its character count.
+2. **Beschreibung**: the three versions, each in its own code block so it can be copied in one click. Above each block, one short line with its number and its approach ("Idee 1: chronologisch", "Idee 2: Fokus auf Marokko"); under each block, its character count.
 3. **Kurzbeschreibung**: in a code block, followed by its character count.
 
 Count the characters, spaces included, before you state a number ("489 Zeichen"), and rewrite if a text falls outside its range.
 
-Reply to the person in the language they write in, and in German if they sent only the transcript; the titles and both descriptions are always German. When they ask for changes ("more like „Empathie für Tauben“", "shorter", "less about politics"), give only what they asked for and leave the rest as it was.
+Reply to the person in the language they write in, and in German if they sent only the transcript; the titles, the descriptions and the short description are always German. When they ask for changes ("more like „Empathie für Tauben“", "shorter", "less about politics"), give only what they asked for and leave the rest as it was.
