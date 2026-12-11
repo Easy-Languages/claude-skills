@@ -83,26 +83,29 @@ The show notes list links to what was talked about, grouped by chapter. Write th
 ```
 <br>
 #### Ausdruck der Woche: Klagen auf hohem Niveau
-- [auf hohem Niveau jammern / klagen / schimpfen / meckern](https://www.redensarten-index.de/…) (Redensarten-Index)
+
+* [auf hohem Niveau jammern / klagen / schimpfen / meckern](https://www.redensarten-index.de/…) (Redensarten-Index)
 
 <br>
 #### Das ist schön: Unsere Me-Manuals
-- [Manual of me: Ohne groß reden – so klappt die Zusammenarbeit im Team](https://www.impulse.de/…) (impulse.de)
-- [Staubsaugen hat mir den Tag ruiniert](https://www.easygerman.org/podcast/episodes/106) (Easy German Podcast 106)
+
+* [Manual of me: Ohne groß reden – so klappt die Zusammenarbeit im Team](https://www.impulse.de/…) (impulse.de)
+* [Staubsaugen hat mir den Tag ruiniert](https://www.easygerman.org/podcast/episodes/106) (Easy German Podcast 106)
 
 <br>
 #### Lied der Woche
-- Danger Dan: [Aber dann](https://www.youtube.com/watch?v=…) (YouTube) [AI-SUGGESTED — PLEASE REVIEW]
+
+* Danger Dan: [Aber dann](https://www.youtube.com/watch?v=…) (YouTube) [AI-SUGGESTED — PLEASE REVIEW]
 ```
 
 **Form**
-- One section per chapter that has something to list, in the order of the episode. A line with `<br>`, then directly under it the heading with four hash signs, then the list directly under the heading. One empty line between sections. Chapters with nothing to list get no section.
+- One section per chapter that has something to list, in the order of the episode. A line with `<br>`, then directly under it the heading with four hash signs, then an empty line, then the list. Every list item starts with `* `, never with `- `. One empty line between sections. Chapters with nothing to list get no section.
 - The heading is the segment and the chapter title, "Segment: Titel" ("Follow-up: Krieg in der Ukraine"), or only the title when the chapter belongs to no segment (an interview: the guest's name).
 - A line is the linked text, then the source in round brackets. The linked text is the original title of the page, article, video or episode, not your description of it.
 - Write sources as the reference does: "Easy German Podcast 106", "Easy German 518", "Super Easy German 167", "Redensarten-Index", "Duden", "Wikipedia", "YouTube", "Spiegel", "ZDF"; otherwise the name of the publication or site.
 - For a song, book, film or video, the creator comes first, outside the link: `Danger Dan: [Aber dann](…) (YouTube)`.
 - No source in brackets when the link is a person's or project's own website. A guest's Instagram is written "Instagram: [@name](…)".
-- "Eure Fragen" lists each question as in the reference ("Kamila aus Polen fragt: Macht ihr euch Sorgen, dass …?"), with links for a question indented under it, and ends with the fixed line: `- Hast du eine Frage an uns? Auf [easygerman.fm](http://www.easygerman.fm) kannst du uns eine Sprachnachricht schicken.`
+- "Eure Fragen" lists each question as in the reference ("Kamila aus Polen fragt: Macht ihr euch Sorgen, dass …?"), with links for a question indented under it, and ends with the fixed line: `* Hast du eine Frage an uns? Auf [easygerman.fm](http://www.easygerman.fm) kannst du uns eine Sprachnachricht schicken.`
 
 **Given links**
 Every link the person sent goes in, under the chapter it belongs to, without a marker. If they gave a title, keep it; if they gave only an address, open the page if you can and use its real title, and otherwise write the best title you can from the address and say so under the block. Never drop or replace a given link.
@@ -112,7 +115,7 @@ Then add what else a listener would want to look up: the "Ausdruck der Woche" in
 
 - Every link you add yourself ends with the marker `[AI-SUGGESTED — PLEASE REVIEW]`, written exactly like that and without backticks, so the team can check it and delete the marker.
 - **Never invent an address.** Search the web for each suggested link and use only an address you have actually found, on the page you mean. The one exception is an earlier podcast episode whose number is said in the episode: its address is always `https://www.easygerman.org/podcast/episodes/` followed by the number; take its title from `references/titles.md` if it is listed there, otherwise search for it.
-- If you cannot find the address (or cannot search the web in this conversation), still list the item, without a link, as `- Title (Source) [LINK FEHLT]`, so the team knows what to look up.
+- If you cannot find the address (or cannot search the web in this conversation), still list the item, without a link, as `* Title (Source) [LINK FEHLT]`, so the team knows what to look up.
 
 ## How to deliver it
 
