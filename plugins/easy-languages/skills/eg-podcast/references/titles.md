@@ -1,6 +1,6 @@
 # Published episode titles
 
-The titles of the last 300 Easy German Podcast episodes, newest first, collected on 2026-12-09. Each line is the episode number and the title as published.
+The titles of the last 300 Easy German Podcast episodes, newest first, collected on 2026-12-11. Each line is the episode number and the title as published.
 
 - 716: Ich-Handbuch
 - 715: Berlin ist nicht Deutschland

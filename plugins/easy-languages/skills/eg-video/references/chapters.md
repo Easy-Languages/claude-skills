@@ -1,6 +1,6 @@
 # Published video chapters
 
-The chapter names of real Easy German videos, newest first, collected on 2026-12-09. Each entry is the video, then its chapters in order, separated by " | ".
+The chapter names of real Easy German videos, newest first, collected on 2026-12-11. Each entry is the video, then its chapters in order, separated by " | ".
 
 - **SEG 309: Konjunktiv II is Easier Than You Think!**
   Intro | Was ist der Konjunktiv II? | Bildung des Konjunktiv II | Ersatzform mit "würde" | Wichtige Verben im Konjunktiv II | Höfliche Bitten & Fragen | Midroll: Easy German Mitgliedschaft | Wünsche | Ratschläge, Empfehlungen & Vorschläge | Vermutungen & vorsichtige Aussagen | Irreale Bedingungssätze mit "wenn" | Reue, verpasste Chancen & Kritik | Irreale Vergleiche mit "als ob" | Outro

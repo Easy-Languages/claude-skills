@@ -1,6 +1,6 @@
 # Published episode descriptions
 
-The title, short description and description of recent Easy German Podcast episodes, newest first, collected on 2026-12-09. The description is the paragraph at the top of the show notes.
+The title, short description and description of recent Easy German Podcast episodes, newest first, collected on 2026-12-11. The description is the paragraph at the top of the show notes.
 
 ### 716: Ich-Handbuch
 

@@ -1,6 +1,6 @@
 # Published video descriptions
 
-The summary paragraphs of real Easy German video descriptions, newest first, collected on 2026-12-09. Only the summary is shown; the link blocks and credits around it on YouTube are added by the team from a template.
+The summary paragraphs of real Easy German video descriptions, newest first, collected on 2026-12-11. Only the summary is shown; the link blocks and credits around it on YouTube are added by the team from a template.
 
 ## Easy German (EG)
 
@@ -150,6 +150,12 @@ The summary paragraphs of real Easy German video descriptions, newest first, col
 
 ## Super Easy German (SEG)
 
+### SEG 323: A Daytrip to Greifswald in Slow German
+
+**DE:** In dieser Episode sind wir in Greifswald, einer Universitätsstadt in Mecklenburg-Vorpommern - auf langsamem Deutsch. Unser Zuschauer Kayum aus Turkmenistan studiert hier und zeigt uns seine Stadt, während Janusz erst einmal herausfinden muss, wo Greifswald überhaupt liegt. Wir sehen, wo der Maler Caspar David Friedrich geboren wurde, probieren im Teekontor Lakritz und Schokolade in Fischform, und Janusz isst auf dem Markt ein Backfischbrötchen. Außerdem treffen wir die Zuschauerin Elmira, erfahren, wie viele Studierende in Greifswald leben, und schnuppern am Hafen ein bisschen Meeresluft.
+
+**EN:** In this episode, we are in Greifswald, a university town in Mecklenburg-Western Pomerania - in slow German. Our viewer Kayum from Turkmenistan studies here and shows us his city, while Janusz first has to find out where Greifswald actually is. We see where the painter Caspar David Friedrich was born, try liquorice and fish-shaped chocolate at a Teekontor (tea shop), and Janusz eats a Backfischbrötchen (fried fish sandwich) at the market. We also meet our viewer Elmira, learn how many students live in Greifswald, and get a breath of sea air at the harbour.
+
 ### SEG 322: Stuttgart in Slow German: Explore the City With Us!
 
 **DE:** In dieser Episode sind wir in Stuttgart, der Hauptstadt von Baden-Württemberg - auf langsamem Deutsch. Gemeinsam mit unseren Zuschauerinnen Yian und Rachel erkunden wir die Stadt und erfahren, woher der Name Stuttgart kommt. Wir besuchen das Neue und das Alte Schloss, spazieren über den Wochenmarkt und probieren typisch schwäbische Spezialitäten wie Zwiebelkuchen, Brezeln und Maultaschen. Außerdem entdecken wir die Königstraße, erfahren, warum Stuttgart in einem Kessel liegt, und fahren mit der berühmten Zahnradbahn „Zacke“ den Berg hinauf.
@@ -239,9 +245,3 @@ The summary paragraphs of real Easy German video descriptions, newest first, col
 **DE:** Habt ihr in Deutschland schon mal Pakete oder Briefe verschickt? Dafür muss man nicht nur wissen, welche verschiedenen Versandmöglichkeiten es gibt. Man braucht auch ganz viele besondere Wörter und Ausdrücke. Und deshalb sind wir in Super Easy German-Episode 308 in einer echten Postfiliale und zeigen euch, wie das alles funktioniert – auf langsamem Deutsch.
 
 **EN:** Have you ever sent packages or letters in Germany? To do that, you don’t just need to know the different shipping options available. You also need to know a lot of specific words and phrases. That’s why in this Super Easy episode 308 we’re at a real post office today to show you how it all works—in slow German.
-
-### SEG 307: 17 German Reflexive Verbs You Need to Know (Beginner Friendly)
-
-**DE:** In dieser Episode geht es um reflexive Verben! Diese Verben haben immer ein Reflexivpronomen und es gibt ziemlich viele davon. Erik zeigt euch einige der wichtigsten, wie “sich anziehen” und “sich freuen”. Außerdem erfahrt ihr mehr über die Grammatik: Wie ist die Wortstellung? Und wann steht das Reflexivpronomen und Akkusativ und wann im Dativ?
-
-**EN:** This episode is all about reflexive verbs! These verbs always take a reflexive pronoun, and there are quite a few of them. Erik will show you some of the most important ones, such as “sich anziehen” (to get dressed) and “sich freuen auf” (to look forward to). You’ll also learn more about the grammar: What is the word order? And when does the reflexive pronoun take the accusative case, and when does it take the dative?
