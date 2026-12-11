@@ -211,7 +211,7 @@ Real Easy German videos, newest first, collected on 2026-12-11. The title is sho
 
 | Code | Published | Title | Thumbnail text | Views |
 |---|---|---|---|---|
-| SEG 323 | 2026-12-09 | A Daytrip to Greifswald in Slow German |  | 90k |
+| SEG 323 | 2026-12-09 | A Daytrip to Greifswald in Slow German | A DAY IN OUR LIVES | 90k |
 | SEG 322 | 2026-12-02 | Stuttgart in Slow German: Explore the City With Us! | EIN TAG IN STUTTGART / IN SLOW GERMAN | 201k |
 | SEG 321 | 2026-11-25 | How to Make Small Talk in German (for Beginners) | SMALL TALK / AT A GERMAN PARTY | 182k |
 | SEG 320 | 2026-11-18 | Driving Lesson in Slow German | FAHRSCHULE / IN SLOW GERMAN | 116k |
