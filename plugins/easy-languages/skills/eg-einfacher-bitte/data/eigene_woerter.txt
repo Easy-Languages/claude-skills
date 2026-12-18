@@ -1,0 +1,16 @@
+# Eigene Wörter: Namen und Begriffe von Easy Languages, die im Text bleiben dürfen.
+# Diese Wörter werden bei der Prüfung nicht als "schwer" markiert.
+# Ein Wort pro Zeile. Zeilen mit # werden ignoriert. Gerne ergänzen.
+
+Easy
+German
+Languages
+Easy German
+Easy Languages
+Podcast
+Newsletter
+Mitglied
+Mitgliedschaft
+Episode
+Folge
+Team

@@ -1,0 +1,47 @@
+# Grundwörter, die in den DWDS-Goethe-Listen fehlen, aber auf A1/A2 sicher bekannt sind.
+# Vor allem Funktionswörter, Kurzformen und einige offensichtliche Lücken.
+# Ein Wort pro Zeile. Zeilen mit # werden ignoriert.
+
+# Pronomen und Artikelwörter
+du
+dieser
+jener
+anderer
+viele
+manche
+beide
+
+# Präposition + Artikel
+im
+am
+ins
+ans
+zum
+zur
+vom
+beim
+
+# Konnektoren und Adverbien (A1/A2)
+sondern
+danach
+dann
+also
+dazu
+darum
+davon
+daran
+
+# Offensichtliche Lücken
+Monat
+null
+möchten
+liebe
+lieber
+beste
+bester
+Video
+App
+Website
+online
+Link
+Hallo

@@ -1,1 +1,5 @@
 .DS_Store
+# Licensed Goethe word lists for eg-einfacher-bitte: local only, never in this public repository
+plugins/easy-languages/skills/eg-einfacher-bitte/data/A1.csv
+plugins/easy-languages/skills/eg-einfacher-bitte/data/A2.csv
+plugins/easy-languages/skills/eg-einfacher-bitte/data/wortformen.txt
