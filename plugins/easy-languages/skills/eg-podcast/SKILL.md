@@ -1,6 +1,6 @@
 ---
 name: eg-podcast
-description: Writes the publishing texts for an Easy German Podcast episode from its transcript - 40 title ideas, three different versions of the episode description, the short description, and the links for the show notes as Markdown, all in German. Use when someone pastes or uploads the transcript of an Easy German Podcast episode and wants title ideas, a description, a short description (subtitle), show-notes links, or types /eg-podcast.
+description: Titles, descriptions and show-notes links for an Easy German Podcast episode, from its transcript.
 ---
 
 # Easy German Podcast: titles, descriptions and show-notes links

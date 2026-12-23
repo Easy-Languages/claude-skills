@@ -1,6 +1,6 @@
 ---
 name: vocab-list
-description: Creates the vocabulary list for an Easy Languages video in the exact format the membership platform imports (for example "Noun[m], Arzt[Ärzte], doctor"), for German or any other language. Formats a given list of words, or picks the vocabulary from a transcript first. Use when someone pastes words, a rough vocab list or a video transcript and wants the vocab list, or types /vocab-list.
+description: Vocabulary list in the membership platform's import format, from words or a transcript.
 ---
 
 # Vocabulary list

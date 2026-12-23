@@ -1,6 +1,6 @@
 ---
 name: video-synopsis
-description: Writes a one-paragraph English synopsis (600 to 800 characters) of an Easy Languages video from its transcript, whatever language the video is in. Use when someone pastes or uploads a transcript of a language-learning video from any Easy Languages channel (Easy Spanish, Easy French, Easy Polish and so on) and wants a synopsis or summary, or types /video-synopsis. For Easy German videos, eg-video writes the description instead.
+description: One-paragraph English synopsis of any Easy Languages video, from its transcript. For Easy German, use eg-video.
 ---
 
 # Video synopsis

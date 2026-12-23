@@ -1,6 +1,6 @@
 ---
 name: eg-transkript-pdf
-description: Renders an Easy German bilingual transcript .txt (German line, English line underneath) into the designed A4 PDF for the membership platform. Use for /eg-transkript-pdf, "Transkript-PDF", or a German/English transcript txt that should become a PDF.
+description: Turns a German/English transcript .txt into the designed PDF.
 ---
 
 # Easy German Transkript-PDF

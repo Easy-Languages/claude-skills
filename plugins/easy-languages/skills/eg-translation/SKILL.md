@@ -1,6 +1,6 @@
 ---
 name: eg-translation
-description: Translates Easy German subtitles from German into English, line by line, keeping each English line under its German line - as a full bilingual transcript file for a YouTube video, or as a short block for an Instagram Reel. Use when someone pastes or uploads line-separated German subtitles or a German transcript of an Easy German video or reel and wants the English translation, or types /eg-translation.
+description: Translates Easy German subtitles into English, line by line.
 ---
 
 # Easy German: line-by-line translation into English

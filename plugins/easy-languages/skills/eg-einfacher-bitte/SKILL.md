@@ -1,6 +1,6 @@
 ---
 name: eg-einfacher-bitte
-description: Schreibt deutsche Texte (vor allem E-Mails) in einfache Sprache auf ca. A2-Niveau um, damit Deutschlernende sie gut verstehen. Nutzt ein Prüfskript für Länge, Satzlänge und Grammatik. Verwende diesen Skill bei /eg-einfacher-bitte und immer, wenn jemand einen deutschen Text einfügt und ihn einfacher, leichter, verständlicher, "für Anfänger", "für Lernende", "auf A2" oder "in einfacher Sprache" haben möchte – auch wenn nur "mach das einfacher" oder "vereinfachen" dasteht oder einfach nur ein deutscher E-Mail-Text ohne weitere Anweisung eingefügt wird.
+description: Schreibt deutsche Texte in einfache Sprache (A2) um. Auch bei "mach das einfacher".
 ---
 
 # Einfache Sprache (A2)

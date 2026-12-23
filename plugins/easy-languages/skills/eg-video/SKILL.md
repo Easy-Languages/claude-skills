@@ -1,6 +1,6 @@
 ---
 name: eg-video
-description: Writes the publishing texts for an Easy German or Super Easy German YouTube video from its transcript - the video description in English and German, suggested chapter names, and 15 title and thumbnail-text pairs, shown as a page. Use when someone pastes or uploads the transcript of an Easy German video and wants titles, thumbnail text, a description, chapters, or types /eg-video.
+description: Titles, thumbnail text, description and chapters for an Easy German video, from its transcript.
 ---
 
 # Easy German video: description, chapters, titles and thumbnail text
